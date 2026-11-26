@@ -1,1 +1,6 @@
-.venv/
+.venv
+.DS_Store
+.agents/
+.claude/
+apresentacao/
+skills-lock.json
